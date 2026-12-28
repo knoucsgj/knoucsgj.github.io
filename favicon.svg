@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="knouBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0054A6"/>
+      <stop offset="100%" stop-color="#00356B"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded App Icon Background -->
+  <rect width="64" height="64" rx="15" fill="url(#knouBg)"/>
+  <!-- KNOU Amber-Orange Digital Pixel Spark -->
+  <rect x="29.5" y="9" width="5" height="5" rx="1" fill="#F39200"/>
+  <rect x="34.5" y="6" width="3.5" height="3.5" rx="0.8" fill="#FFB020"/>
+  <!-- Open-Book Shield Silhouette -->
+  <path d="M16 17.5C22.5 17.5 27.5 19.5 32 23.2C36.5 19.5 41.5 17.5 48 17.5V34.5C48 44.2 40.8 50.8 32 54.8C23.2 50.8 16 44.2 16 34.5V17.5Z" stroke="#FFFFFF" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- Code Brackets </> -->
+  <path d="M26.5 30.5L21.8 34.5L26.5 38.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37.5 30.5L42.2 34.5L37.5 38.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34.2 28.5L29.8 40.5" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- KNOU Sky-Cyan Orbital Ring Front Arc -->
+  <path d="M10.5 42.5C11.5 48.2 23.8 48.5 37.8 42.8C50.5 37.6 56.8 29.5 52.8 24.8" stroke="#00A3EE" stroke-width="3.6" stroke-linecap="round"/>
+</svg>
